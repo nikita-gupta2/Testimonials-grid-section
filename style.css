@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');*{
+    padding: 0;
+    margin: 0;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html{
+    font-size: 1rem;
+}
+:root {
+--purple-50: hsl(260, 100%, 95%);
+--purple-300: hsl(264, 82%, 80%);
+--purple-500: hsl(263, 55%, 52%);
+--white: hsl(0, 0%, 100%);
+--grey-100: hsl(214, 17%, 92%);
+--grey-200: hsl(0, 0%, 81%);
+--grey-400: hsl(224, 10%, 45%);
+--grey-500: hsl(217, 19%, 35%);
+--grey-blue: hsl(219, 29%, 14%);
+--black: hsl(0, 0%, 7%);
+}
+.purple-50 {
+  color: hsl(260, 100%, 95%);
+}
+
+.purple-300 {
+  color: hsl(264, 82%, 80%);
+}
+
+.purple-500 {
+  background-color: hsl(263, 55%, 52%);
+}
+
+.white {
+  background-color: hsl(0, 0%, 100%);
+}
+
+.grey-100 {
+  color: hsl(214, 17%, 92%);
+}
+
+.grey-200 {
+  color: hsl(0, 0%, 81%);
+}
+
+.grey-400 {
+  color: hsl(224, 10%, 45%);
+}
+
+.grey-500 {
+  background-color: hsl(217, 19%, 35%);
+}
+
+.grey-blue {
+  background-color: hsl(219, 29%, 14%);
+}
+
+.black {
+  color: hsl(0, 0%, 7%);
+}
+
+body{
+    font-family: "Barlow Semi Condensed", sans-serif;
+    letter-spacing: 0;
+    line-height: 1.2; 
+    min-height: 100vh;
+    background-color: #F6F5F6;
+    position: relative;
+}
+.text-preset-1 {
+  font-weight: 600;        
+  font-size: 1.25rem;
+}
+.text-preset-2 {
+  font-weight: 500;    
+  line-height: 1.1;     
+  font-size: 0.8125rem;  
+}
+.text-preset-3 {       
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+.text-preset-4 {    
+      font-weight: 500;
+  font-size: 0.6875rem;   
+    line-height: 1.1;   
+}
+
+.box{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 19.0625rem;
+    top: 4.5625rem;
+    display: grid;
+    grid-template-columns: repeat(1fr);
+    grid-template-areas: 
+            " box1"
+            " box2"
+            " box3"
+            " box4"
+            " box5";
+    gap:2rem;
+}
+  .box1{ grid-area: box1;}
+  .box2{ grid-area: box2;}
+  .box3{ grid-area: box3;}
+  .box4{ grid-area: box4;}
+  .box5{ grid-area: box5;}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 1rem;
+    padding: 2rem;
+    border-radius: 0.5rem;
+}
+.box1 h1 ,.box2 h1{
+    color: var(--white);
+}
+
+.box2 h2 ,.box4 h2{
+    color: var(--grey-100);
+}
+
+.box3 h1 .box5 h1{
+    color: var(--grey-500);
+}
+
+.box3 h2 ,.box5 h2{
+    color: var(--grey-400);
+}
+
+.box4 h1{
+    color: var(--grey-200);
+}
+
+.profile{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 1.0625rem;
+}
+.profile img{
+    width: 1.75rem;
+    height: 1.75rem;
+}
+
+.name{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+.box1{
+    position: relative;
+}
+.text{
+    width: 6.5rem;
+    height: 6.375rem;
+    position: absolute;
+    top: 0;
+    left: 23.5rem;
+    z-index: 0;
+    display: none;
+}
+.box1 *:not(.text) {
+  position: relative;
+  z-index: 1;
+}
+@media (min-width: 48rem){
+    .box{
+    width: 40.4375rem;
+    top: 5.1875rem;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-areas: 
+            " box1 box1 "
+            " box2 box3"
+            " box4 box4"
+            " box5 box5";
+    gap:2rem;
+}
+  .box1{ grid-area: box1;}
+  .box2{ grid-area: box2;}
+  .box3{ grid-area: box3;}
+  .box4{ grid-area: box4;}
+  .box5{ grid-area: box5;}
+
+  .text{
+    display: block;
+  }
+}
+
+@media (min-width: 72rem){
+    .box{
+    width: 69.625rem;
+    top: 14.3125rem;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-areas: 
+            " box1 box1 box2 box5 "
+            " box3 box4 box4 box5 ";
+    gap:2rem;
+}
+  .box1{ grid-area: box1;}
+  .box2{ grid-area: box2;}
+  .box3{ grid-area: box3;}
+  .box4{ grid-area: box4;}
+  .box5{ grid-area: box5;
+}
+  
+}
+
