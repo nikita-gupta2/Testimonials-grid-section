@@ -202,7 +202,7 @@ body{
 @media (min-width: 72rem){
     .box{
     width: 69.625rem;
-    top: 14.3125rem;
+    top: 9.9375rem;
     display: grid;
     grid-template-columns: repeat(4,1fr);
     grid-template-areas: 
@@ -215,7 +215,5 @@ body{
   .box3{ grid-area: box3;}
   .box4{ grid-area: box4;}
   .box5{ grid-area: box5;
+} 
 }
-  
-}
-
